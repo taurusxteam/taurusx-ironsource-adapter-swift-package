@@ -5,7 +5,7 @@ An iOS adapter for integrating TaurusX ads with ironSource (LevelPlay), distribu
 
 ## Requirements
 
-Your project must meet the minimum Xcode and iOS requirements of the adapter and its SDK dependencies. Refer to the selected version's package declaration and the relevant SDK documentation.
+The adapter requires iOS 13.0 or later and Xcode 16 or later, in line with the requirements of its SDK dependencies.
 
 ## Installation
 
